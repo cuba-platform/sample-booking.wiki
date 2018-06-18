@@ -31,4 +31,10 @@ User can update and delete only own entities.
 It is recommended to use DTOs (Data Transfer Object) as a result of REST Service method invocation
 to avoid sending sensitive data.
 
+Service:
+
+![REST Service](./img/rest_service.png)
+
+DTO:
+
 ![DTO](./img/dto.png)
