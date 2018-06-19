@@ -1,16 +1,16 @@
-### Security settings
+### Security Settings
 
 Two important things that should be always correctly configured:
 
-- User roles
+- User Roles
 - Access Groups
 
-Roles enable to manage whether some user is allowed to perform some actions.
-Access groups determine which entities can be updated, deleted, etc by some user.
+Roles enable to manage the users' rights to perform particular actions.
+Access groups determine which entities can be updated, deleted, etc by a particular user.
 
 #### Demo role example
 
-Here we use denying role and allow to perform only specific actions.
+Here we use the denying role and allow to perform only specific actions.
 
 Screens permissions:
 
@@ -22,7 +22,7 @@ Entities permissions:
 
 #### Access group constraints example
 
-User can update and delete only own entities.
+Users can update and delete only their own entities.
 
 ![Access group constraints](./img/access_group_constraints.png)
 
