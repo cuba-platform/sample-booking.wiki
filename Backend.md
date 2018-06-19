@@ -8,7 +8,7 @@ Two important things that should be always correctly configured:
 Roles enable to manage the users' rights to perform particular actions.
 Access groups determine which entities can be updated, deleted, etc by a particular user.
 
-#### Demo role example
+#### Demo Role Example
 
 Here we use the denying role and allow to perform only specific actions.
 
@@ -20,13 +20,13 @@ Entities permissions:
 
 ![Screens permissions](./img/demo_role_2.png)
 
-#### Access group constraints example
+#### Access Group Constraints Example
 
 Users can update and delete only their own entities.
 
 ![Access group constraints](./img/access_group_constraints.png)
 
-### Return DTOs from REST Services instead of entities
+### Return DTOs from REST Services instead of Entities
 
 It is recommended to use DTOs (Data Transfer Object) as a result of REST Service method invocation
 to avoid sending sensitive data.
