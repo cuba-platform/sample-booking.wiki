@@ -1,9 +1,7 @@
 ### Abstract
 
 This tutorial provides a guide, explaining how common tasks can be solved
-while developing Polymer client for real-world CUBA-based application. 
-You can also find general code style recommendations and some technical specifications
-for this sample here.
+while developing Polymer client for real-world CUBA-based application.
 
 We will use [CUBA Studio](https://www.cuba-platform.com/development-tools#cubastudio) - 
 a specialized rapid application development tool for CUBA applications. 
@@ -18,6 +16,10 @@ Supported DB's: HSQL, PostgreSQL
 
 ### Screenshots
 
+Calendar View:
+
 ![Calendar View](./img/calendar-view.png)
+
+Category Editor:
 
 ![Category Editor](./img/category-editor.png)
