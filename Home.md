@@ -1,7 +1,7 @@
 ### Abstract
 
 This tutorial provides a guide, explaining how common tasks can be solved
-while developing Polymer client for real-world CUBA-based application.
+while developing Polymer client for a real-world CUBA-based application.
 
 We will use [CUBA Studio](https://www.cuba-platform.com/development-tools#cubastudio) - 
 a specialized rapid application development tool for CUBA applications. 
