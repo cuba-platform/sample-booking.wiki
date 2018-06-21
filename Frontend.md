@@ -46,7 +46,7 @@ General use-cases are:
 - create/update entity: `this.app.commitEntity('booking$Category', category)`
 - delete entity: `this.app.deleteEntity('booking$Category', categoryId)`
 
-Both methods return Promise.
+Both methods return [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
 
 If an object passed to the `commitEntity()` method does not have `id`, a new entity will be created.
 

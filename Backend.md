@@ -5,8 +5,12 @@ Two important things that should be always correctly configured:
 - User Roles
 - Access Groups
 
-Roles enable to manage the users' rights to perform particular actions.
-Access groups determine which entities can be updated, deleted, etc by a particular user.
+Roles enable to manage the users' rights to perform particular actions
+([docs](https://doc.cuba-platform.com/manual-6.9/roles.html)).
+
+Access groups determine which entities can be updated, deleted, etc
+by a particular user
+([docs](https://doc.cuba-platform.com/manual-6.9/groups.html)).
 
 #### Demo Role Example
 
@@ -28,13 +32,14 @@ Users can update and delete only their own entities.
 
 ### Return DTOs from REST Services instead of Entities
 
-It is recommended to use DTOs (Data Transfer Object) as a result of REST Service method invocation
-to avoid sending sensitive data.
+It is recommended to use DTOs (Data Transfer Object) as a result of
+[REST Service](https://doc.cuba-platform.com/manual-6.9/rest_api_v2_services_config.html)
+method invocation to avoid sending sensitive data.
 
-Service:
+Service ([sources](https://github.com/cuba-platform/sample-booking/blob/master/modules/core/src/com/company/samplebooking/service/BookingsLoadServiceBean.java)):
 
 ![REST Service](./img/rest_service.png)
 
-DTO:
+DTO ([sources](https://github.com/cuba-platform/sample-booking/blob/master/modules/global/src/com/company/samplebooking/service/BookingDTO.java)):
 
 ![DTO](./img/dto.png)
